@@ -100,4 +100,4 @@ notepad.desktop      Linux app-menu launcher
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Modify share redistribute to your hearts content. i dont care.
